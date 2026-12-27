@@ -1,0 +1,47 @@
+{
+  "count": 6,
+  "bboxes": [
+    {
+      "id": 1,
+      "xmin": 64,
+      "ymin": 21,
+      "xmax": 86,
+      "ymax": 31
+    },
+    {
+      "id": 2,
+      "xmin": 19,
+      "ymin": 22,
+      "xmax": 37,
+      "ymax": 34
+    },
+    {
+      "id": 3,
+      "xmin": 99,
+      "ymin": 43,
+      "xmax": 109,
+      "ymax": 61
+    },
+    {
+      "id": 4,
+      "xmin": 25,
+      "ymin": 67,
+      "xmax": 43,
+      "ymax": 81
+    },
+    {
+      "id": 5,
+      "xmin": 61,
+      "ymin": 77,
+      "xmax": 83,
+      "ymax": 87
+    },
+    {
+      "id": 6,
+      "xmin": 93,
+      "ymin": 95,
+      "xmax": 107,
+      "ymax": 113
+    }
+  ]
+}
